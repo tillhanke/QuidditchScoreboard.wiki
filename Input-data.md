@@ -14,7 +14,9 @@ The rosters should be in "iso-8859-1" codin and formated as follows:
 
 [playernumber]:[player name]
 
+
 as example:
+
 
 Holyhead Harpies
 
