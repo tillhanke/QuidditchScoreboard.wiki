@@ -11,10 +11,13 @@ folders. Within each of these folders the files for the teams participating at t
 The rosters should be in "iso-8859-1" codin and formated as follows:
 
 [teamname]
+
 [playernumber]:[player name]
 
 as example:
 
 Holyhead Harpies
+
 42:Gwenog Jones
+
 32:Ginny Weasley
